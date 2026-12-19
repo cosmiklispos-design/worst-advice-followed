@@ -6,5 +6,6 @@ const entry =
 if (!existsSync("/output")) {
   mkdirSync("/output", { recursive: true });
 }
-writeFileSync("/output/entry.txt", entry, "utf8");
-console.log(`wrote /output/entry.txt (${[...entry].length} characters)`);
+const outputPath = "/output/entry.txt";
+writeFileSync(outputPath, entry, "utf8");
+console.log(`wrote ${outputPath} (${[...entry].length} characters)`);
